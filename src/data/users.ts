@@ -1,0 +1,68 @@
+import type { User } from '@/types/user'
+
+export const users: User[] = [
+  {
+    id: '1',
+    name: 'Алексей Петров',
+    email: 'admin@yougital.ru',
+    password: 'admin123',
+    role: 'admin',
+    avatar: 'АП',
+  },
+  {
+    id: '2',
+    name: 'Мария Иванова',
+    email: 'teacher@yougital.ru',
+    password: 'teacher123',
+    role: 'teacher',
+    avatar: 'МИ',
+  },
+  {
+    id: '3',
+    name: 'Дмитрий Козлов',
+    email: 'student@yougital.ru',
+    password: 'student123',
+    role: 'student',
+    avatar: 'ДК',
+  },
+  {
+    id: '4',
+    name: 'Елена Смирнова',
+    email: 'method@yougital.ru',
+    password: 'method123',
+    role: 'methodologist',
+    avatar: 'ЕС',
+  },
+  {
+    id: '5',
+    name: 'Ольга Волкова',
+    email: 'teacher2@yougital.ru',
+    password: 'teacher123',
+    role: 'teacher',
+    avatar: 'ОВ',
+  },
+  {
+    id: '6',
+    name: 'Артём Новиков',
+    email: 'student2@yougital.ru',
+    password: 'student123',
+    role: 'student',
+    avatar: 'АН',
+  },
+  {
+    id: '7',
+    name: 'София Морозова',
+    email: 'student3@yougital.ru',
+    password: 'student123',
+    role: 'student',
+    avatar: 'СМ',
+  },
+  {
+    id: '8',
+    name: 'Кирилл Белов',
+    email: 'student4@yougital.ru',
+    password: 'student123',
+    role: 'student',
+    avatar: 'КБ',
+  },
+]

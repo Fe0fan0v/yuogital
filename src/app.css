@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary Colors */
+  --color-primary: #4A6CF7;
+  --color-primary-light: #6B8AFF;
+  --color-primary-dark: #3A56D4;
+
+  /* Accent */
+  --color-accent: #7B61FF;
+  --color-accent-light: #9580FF;
+  --color-accent-dark: #6347E0;
+
+  /* Cyan */
+  --color-cyan: #00C2FF;
+  --color-cyan-light: #33D1FF;
+  --color-cyan-dark: #00A3D9;
+
+  /* Neutrals */
+  --color-dark: #1E293B;
+  --color-muted: #64748B;
+  --color-light: #F1F5F9;
+  --color-lighter: #F8FAFC;
+  --color-border: #E2E8F0;
+
+  /* Success / Warning / Error */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+
+  /* Fonts */
+  --font-heading: 'Nunito', sans-serif;
+  --font-body: 'Quicksand', sans-serif;
+
+  /* Sidebar */
+  --spacing-sidebar: 256px;
+  --spacing-sidebar-collapsed: 80px;
+
+  /* Border Radius */
+  --radius-card: 16px;
+  --radius-button: 12px;
+  --radius-input: 10px;
+  --radius-badge: 8px;
+}
+
+/* Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-dark);
+  background: var(--color-lighter);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-muted);
+}
+
+/* Gradient utilities */
+.gradient-primary {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+}
+
+.gradient-cyan {
+  background: linear-gradient(135deg, var(--color-cyan), var(--color-primary));
+}
+
+.gradient-accent {
+  background: linear-gradient(135deg, var(--color-accent), var(--color-cyan));
+}
+
+.gradient-full {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent), var(--color-cyan));
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
